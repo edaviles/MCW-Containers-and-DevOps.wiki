@@ -10,3 +10,6 @@ web: https://github.com/edaviles/fabmedical_content-web
 Before the Hand on Lab: http://bit.ly/2kFW1NF
 
 Hand on Lab Guide : http://bit.ly/2mkXJEv 
+
+Demo AKS : Quickstart: Deploy an Azure Kubernetes Service (AKS) cluster using the Azure CLI : http://bit.ly/2lVgHBk
+Demo Code : App : https://github.com/Azure-Samples/azure-voting-app-redis
