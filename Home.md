@@ -7,6 +7,6 @@ API : https://github.com/edaviles/fabmedical_content-api
 init: https://github.com/edaviles/fabmedical_content-init
 web: https://github.com/edaviles/fabmedical_content-web
 
-Before the Hand on Lab: http://bit.ly/2mmlzjf 
+Before the Hand on Lab: http://bit.ly/2kFW1NF
 
 Hand on Lab Guide : http://bit.ly/2mkXJEv 
