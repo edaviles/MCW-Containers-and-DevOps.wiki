@@ -2,6 +2,8 @@
 
 Wiki: App Development Tack @ Bogota: http://bit.ly/2klUImG 
 
+______________________________________ Day 1 ______________________________________________
+
 Repos :
 * API : https://github.com/edaviles/fabmedical_content-api
 * Init: https://github.com/edaviles/fabmedical_content-init
@@ -19,3 +21,16 @@ az aks get-credentials --name fabmedical-SUFFIX --resource-group fabmedical-SUFF
 
 Use this:
 az login --service-principal -u [APP ID] -p [SECRET] --tenant [TENANT ID]
+
+
+______________________________________ Day 1 End ______________________________________________
+
+______________________________________ Day 2 __________________________________________________
+
+Serverless Day: https://github.com/Microsoft/MCW-Serverless-architecture (Download Code Project)
+Navigate to C:\ServerlessMCW\MCW-Serverless-architecture-master\Hands-on lab\starter
+
+Open solution "TollBooth.sln" on Visual Studio. Use your Windows VM as a Developer Machine.
+
+HoL Guide: http://bit.ly/2ks6oEC
+______________________________________ Day 2 End  ______________________________________________
