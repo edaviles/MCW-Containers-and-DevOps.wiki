@@ -33,4 +33,5 @@ Navigate to C:\ServerlessMCW\MCW-Serverless-architecture-master\Hands-on lab\sta
 Open solution "TollBooth.sln" on Visual Studio. Use your Windows VM as a Developer Machine.
 
 HoL Guide: http://bit.ly/2ks6oEC
+
 ______________________________________ Day 2 End  ______________________________________________
