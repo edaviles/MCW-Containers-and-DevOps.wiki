@@ -35,3 +35,13 @@ Open solution "TollBooth.sln" on Visual Studio. Use your Windows VM as a Develop
 HoL Guide: http://bit.ly/2ks6oEC
 
 ______________________________________ Day 2 End  ______________________________________________
+
+_______________________________________ Day 3  _________________________________________________
+
+DevOps Day
+
+Before the HoL, Code Project : http://bit.ly/2m2kHjq 
+
+HoL Guide: http://bit.ly/2mqFeyF
+
+______________________________________ Day 3 End  ______________________________________________
