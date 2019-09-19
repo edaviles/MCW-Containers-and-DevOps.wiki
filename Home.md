@@ -40,7 +40,7 @@ _______________________________________ Day 3  _________________________________
 
 DevOps Day
 
-Before the HoL, Code Project : http://bit.ly/2m2kHjq 
+Before the HoL, download Code Project : http://bit.ly/2m2kHjq 
 
 HoL Guide: http://bit.ly/2mqFeyF
 
