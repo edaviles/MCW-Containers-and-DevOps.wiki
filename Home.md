@@ -44,6 +44,9 @@ Before the HoL, download Code Project : http://bit.ly/2m2kHjq
 
 HoL Guide: http://bit.ly/2mqFeyF
 
+Samples and Labs : Get started with Azure DevOps : Azure DevOps Labs
+https://www.azuredevopslabs.com/ 
+
 Azure DevOps Demo Generator : http://bit.ly/2m2dxfm
 
 ______________________________________ Day 3 End  ______________________________________________
