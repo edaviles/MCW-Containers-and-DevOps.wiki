@@ -49,4 +49,6 @@ https://www.azuredevopslabs.com/
 
 Azure DevOps Demo Generator : http://bit.ly/2m2dxfm
 
+Template : https://1drv.ms/t/s!Arx5JRuoZdOEsbpzsW1ll92KZxeXWA?e=hzjc7N
+
 ______________________________________ Day 3 End  ______________________________________________
