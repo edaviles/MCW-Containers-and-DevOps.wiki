@@ -1,6 +1,6 @@
-**# ### ## # Welcome PET @ Bogota : Track App Development **
+**# ### ## # Welcome PET @ Mexico: Track App Development **
 
-Wiki: App Development Tack @ Mexico: 
+Wiki: App Development Tack : 
 
 ______________________________________ Day 1 ______________________________________________
 
