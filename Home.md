@@ -1,13 +1,13 @@
 **# ### ## # Welcome PET @ Bogota : Track App Development **
 
-Wiki: App Development Tack @ Bogota: http://bit.ly/2klUImG 
+Wiki: App Development Tack @ Mexico: 
 
 ______________________________________ Day 1 ______________________________________________
 
 Repos :
-* API : https://github.com/edaviles/fabmedical_content-api
-* Init: https://github.com/edaviles/fabmedical_content-init
-* Web: https://github.com/edaviles/fabmedical_content-web
+* API : https://github.com/edaviles/lab_content_api
+* Init: https://github.com/edaviles/lab_content_init
+* Web: https://github.com/edaviles/lab_content_web
 
 Before the Hand on Lab: http://bit.ly/2kFW1NF
 
